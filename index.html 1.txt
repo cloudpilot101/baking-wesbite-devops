@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shalini Bakes - Homemade with Love</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Shalini Bakes 🍰</h1>
+    <p>Homemade Cakes, Cookies & More – Made with Love</p>
+  </header>
+
+  <section class="about">
+    <h2>About Us</h2>
+    <p>Welcome to Shalini Bakes! I’m Shalini, a passionate home baker offering delicious heart-shaped cookies, soft brownies, and custom cakes for every occasion.</p>
+  </section>
+
+  <section class="products">
+    <h2>Our Specials</h2>
+    <ul>
+      <li>❤️ Heart-Shaped Cookies</li>
+      <li>🍫 Fudgy Brownies</li>
+      <li>🎂 Custom Cakes (Eggless & Egg options)</li>
+    </ul>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> shalinisivacloudengineer@gmail.com</p>
+    <p><strong>Instagram:</strong> @shalinibakes</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Shalini Bakes. All rights reserved.</p>
+  </footer>
+</body>
+</html>
